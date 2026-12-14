@@ -1,0 +1,1142 @@
+{
+ "name": "Bệnh viện mẫu",
+ "northOffsetDeg": 0,
+ "floorHeightM": 4.0,
+ "floors": [
+  {
+   "level": 1,
+   "name": "Tầng 1",
+   "outline": [
+    2,
+    2,
+    80,
+    54
+   ]
+  },
+  {
+   "level": 2,
+   "name": "Tầng 2",
+   "outline": [
+    2,
+    2,
+    80,
+    50
+   ]
+  },
+  {
+   "level": 3,
+   "name": "Tầng 3",
+   "outline": [
+    2,
+    2,
+    80,
+    50
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "id": "n1_124_256",
+   "floor": 1,
+   "x": 12.4,
+   "y": 25.6,
+   "kind": "door"
+  },
+  {
+   "id": "n1_124_280",
+   "floor": 1,
+   "x": 12.4,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n1_312_256",
+   "floor": 1,
+   "x": 31.2,
+   "y": 25.6,
+   "kind": "door"
+  },
+  {
+   "id": "n1_312_280",
+   "floor": 1,
+   "x": 31.2,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n1_524_256",
+   "floor": 1,
+   "x": 52.4,
+   "y": 25.6,
+   "kind": "door"
+  },
+  {
+   "id": "n1_524_280",
+   "floor": 1,
+   "x": 52.4,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n1_710_256",
+   "floor": 1,
+   "x": 71.0,
+   "y": 25.6,
+   "kind": "door"
+  },
+  {
+   "id": "n1_710_280",
+   "floor": 1,
+   "x": 71.0,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n1_124_304",
+   "floor": 1,
+   "x": 12.4,
+   "y": 30.4,
+   "kind": "door"
+  },
+  {
+   "id": "n1_312_304",
+   "floor": 1,
+   "x": 31.2,
+   "y": 30.4,
+   "kind": "door"
+  },
+  {
+   "id": "n1_524_304",
+   "floor": 1,
+   "x": 52.4,
+   "y": 30.4,
+   "kind": "door"
+  },
+  {
+   "id": "n1_420_496",
+   "floor": 1,
+   "x": 42.0,
+   "y": 49.6,
+   "kind": "entrance"
+  },
+  {
+   "id": "n1_420_480",
+   "floor": 1,
+   "x": 42.0,
+   "y": 48,
+   "kind": "corridor"
+  },
+  {
+   "id": "n1_444_80",
+   "floor": 1,
+   "x": 44.4,
+   "y": 8.0,
+   "kind": "lift"
+  },
+  {
+   "id": "n1_420_80",
+   "floor": 1,
+   "x": 42,
+   "y": 8.0,
+   "kind": "corridor"
+  },
+  {
+   "id": "n1_710_304",
+   "floor": 1,
+   "x": 71.0,
+   "y": 30.4,
+   "kind": "stairs"
+  },
+  {
+   "id": "n1_40_280",
+   "floor": 1,
+   "x": 4,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n1_230_280",
+   "floor": 1,
+   "x": 23,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n1_420_280",
+   "floor": 1,
+   "x": 42,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n1_610_280",
+   "floor": 1,
+   "x": 61,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n1_800_280",
+   "floor": 1,
+   "x": 80,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n2_124_256",
+   "floor": 2,
+   "x": 12.4,
+   "y": 25.6,
+   "kind": "door"
+  },
+  {
+   "id": "n2_124_280",
+   "floor": 2,
+   "x": 12.4,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n2_312_256",
+   "floor": 2,
+   "x": 31.2,
+   "y": 25.6,
+   "kind": "door"
+  },
+  {
+   "id": "n2_312_280",
+   "floor": 2,
+   "x": 31.2,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n2_524_256",
+   "floor": 2,
+   "x": 52.4,
+   "y": 25.6,
+   "kind": "door"
+  },
+  {
+   "id": "n2_524_280",
+   "floor": 2,
+   "x": 52.4,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n2_710_256",
+   "floor": 2,
+   "x": 71.0,
+   "y": 25.6,
+   "kind": "door"
+  },
+  {
+   "id": "n2_710_280",
+   "floor": 2,
+   "x": 71.0,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n2_124_304",
+   "floor": 2,
+   "x": 12.4,
+   "y": 30.4,
+   "kind": "door"
+  },
+  {
+   "id": "n2_312_304",
+   "floor": 2,
+   "x": 31.2,
+   "y": 30.4,
+   "kind": "door"
+  },
+  {
+   "id": "n2_524_304",
+   "floor": 2,
+   "x": 52.4,
+   "y": 30.4,
+   "kind": "door"
+  },
+  {
+   "id": "n2_444_80",
+   "floor": 2,
+   "x": 44.4,
+   "y": 8.0,
+   "kind": "lift"
+  },
+  {
+   "id": "n2_420_80",
+   "floor": 2,
+   "x": 42,
+   "y": 8.0,
+   "kind": "corridor"
+  },
+  {
+   "id": "n2_710_304",
+   "floor": 2,
+   "x": 71.0,
+   "y": 30.4,
+   "kind": "stairs"
+  },
+  {
+   "id": "n2_40_280",
+   "floor": 2,
+   "x": 4,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n2_230_280",
+   "floor": 2,
+   "x": 23,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n2_420_280",
+   "floor": 2,
+   "x": 42,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n2_610_280",
+   "floor": 2,
+   "x": 61,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n2_800_280",
+   "floor": 2,
+   "x": 80,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n2_420_480",
+   "floor": 2,
+   "x": 42,
+   "y": 48,
+   "kind": "corridor"
+  },
+  {
+   "id": "n3_124_256",
+   "floor": 3,
+   "x": 12.4,
+   "y": 25.6,
+   "kind": "door"
+  },
+  {
+   "id": "n3_124_280",
+   "floor": 3,
+   "x": 12.4,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n3_312_256",
+   "floor": 3,
+   "x": 31.2,
+   "y": 25.6,
+   "kind": "door"
+  },
+  {
+   "id": "n3_312_280",
+   "floor": 3,
+   "x": 31.2,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n3_524_256",
+   "floor": 3,
+   "x": 52.4,
+   "y": 25.6,
+   "kind": "door"
+  },
+  {
+   "id": "n3_524_280",
+   "floor": 3,
+   "x": 52.4,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n3_710_256",
+   "floor": 3,
+   "x": 71.0,
+   "y": 25.6,
+   "kind": "door"
+  },
+  {
+   "id": "n3_710_280",
+   "floor": 3,
+   "x": 71.0,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n3_124_304",
+   "floor": 3,
+   "x": 12.4,
+   "y": 30.4,
+   "kind": "door"
+  },
+  {
+   "id": "n3_312_304",
+   "floor": 3,
+   "x": 31.2,
+   "y": 30.4,
+   "kind": "door"
+  },
+  {
+   "id": "n3_524_304",
+   "floor": 3,
+   "x": 52.4,
+   "y": 30.4,
+   "kind": "door"
+  },
+  {
+   "id": "n3_444_80",
+   "floor": 3,
+   "x": 44.4,
+   "y": 8.0,
+   "kind": "lift"
+  },
+  {
+   "id": "n3_420_80",
+   "floor": 3,
+   "x": 42,
+   "y": 8.0,
+   "kind": "corridor"
+  },
+  {
+   "id": "n3_710_304",
+   "floor": 3,
+   "x": 71.0,
+   "y": 30.4,
+   "kind": "stairs"
+  },
+  {
+   "id": "n3_40_280",
+   "floor": 3,
+   "x": 4,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n3_230_280",
+   "floor": 3,
+   "x": 23,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n3_420_280",
+   "floor": 3,
+   "x": 42,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n3_610_280",
+   "floor": 3,
+   "x": 61,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n3_800_280",
+   "floor": 3,
+   "x": 80,
+   "y": 28,
+   "kind": "corridor"
+  },
+  {
+   "id": "n3_420_480",
+   "floor": 3,
+   "x": 42,
+   "y": 48,
+   "kind": "corridor"
+  }
+ ],
+ "edges": [
+  {
+   "a": "n1_124_280",
+   "b": "n1_124_256"
+  },
+  {
+   "a": "n1_312_280",
+   "b": "n1_312_256"
+  },
+  {
+   "a": "n1_524_280",
+   "b": "n1_524_256"
+  },
+  {
+   "a": "n1_710_280",
+   "b": "n1_710_256"
+  },
+  {
+   "a": "n1_124_280",
+   "b": "n1_124_304"
+  },
+  {
+   "a": "n1_312_280",
+   "b": "n1_312_304"
+  },
+  {
+   "a": "n1_524_280",
+   "b": "n1_524_304"
+  },
+  {
+   "a": "n1_420_480",
+   "b": "n1_420_496"
+  },
+  {
+   "a": "n1_420_80",
+   "b": "n1_444_80"
+  },
+  {
+   "a": "n1_710_280",
+   "b": "n1_710_304"
+  },
+  {
+   "a": "n1_40_280",
+   "b": "n1_124_280"
+  },
+  {
+   "a": "n1_124_280",
+   "b": "n1_230_280"
+  },
+  {
+   "a": "n1_230_280",
+   "b": "n1_312_280"
+  },
+  {
+   "a": "n1_312_280",
+   "b": "n1_420_280"
+  },
+  {
+   "a": "n1_420_280",
+   "b": "n1_524_280"
+  },
+  {
+   "a": "n1_524_280",
+   "b": "n1_610_280"
+  },
+  {
+   "a": "n1_610_280",
+   "b": "n1_710_280"
+  },
+  {
+   "a": "n1_710_280",
+   "b": "n1_800_280"
+  },
+  {
+   "a": "n1_420_80",
+   "b": "n1_420_280"
+  },
+  {
+   "a": "n1_420_280",
+   "b": "n1_420_480"
+  },
+  {
+   "a": "n2_124_280",
+   "b": "n2_124_256"
+  },
+  {
+   "a": "n2_312_280",
+   "b": "n2_312_256"
+  },
+  {
+   "a": "n2_524_280",
+   "b": "n2_524_256"
+  },
+  {
+   "a": "n2_710_280",
+   "b": "n2_710_256"
+  },
+  {
+   "a": "n2_124_280",
+   "b": "n2_124_304"
+  },
+  {
+   "a": "n2_312_280",
+   "b": "n2_312_304"
+  },
+  {
+   "a": "n2_524_280",
+   "b": "n2_524_304"
+  },
+  {
+   "a": "n2_420_80",
+   "b": "n2_444_80"
+  },
+  {
+   "a": "n2_710_280",
+   "b": "n2_710_304"
+  },
+  {
+   "a": "n2_40_280",
+   "b": "n2_124_280"
+  },
+  {
+   "a": "n2_124_280",
+   "b": "n2_230_280"
+  },
+  {
+   "a": "n2_230_280",
+   "b": "n2_312_280"
+  },
+  {
+   "a": "n2_312_280",
+   "b": "n2_420_280"
+  },
+  {
+   "a": "n2_420_280",
+   "b": "n2_524_280"
+  },
+  {
+   "a": "n2_524_280",
+   "b": "n2_610_280"
+  },
+  {
+   "a": "n2_610_280",
+   "b": "n2_710_280"
+  },
+  {
+   "a": "n2_710_280",
+   "b": "n2_800_280"
+  },
+  {
+   "a": "n2_420_80",
+   "b": "n2_420_280"
+  },
+  {
+   "a": "n2_420_280",
+   "b": "n2_420_480"
+  },
+  {
+   "a": "n3_124_280",
+   "b": "n3_124_256"
+  },
+  {
+   "a": "n3_312_280",
+   "b": "n3_312_256"
+  },
+  {
+   "a": "n3_524_280",
+   "b": "n3_524_256"
+  },
+  {
+   "a": "n3_710_280",
+   "b": "n3_710_256"
+  },
+  {
+   "a": "n3_124_280",
+   "b": "n3_124_304"
+  },
+  {
+   "a": "n3_312_280",
+   "b": "n3_312_304"
+  },
+  {
+   "a": "n3_524_280",
+   "b": "n3_524_304"
+  },
+  {
+   "a": "n3_420_80",
+   "b": "n3_444_80"
+  },
+  {
+   "a": "n3_710_280",
+   "b": "n3_710_304"
+  },
+  {
+   "a": "n3_40_280",
+   "b": "n3_124_280"
+  },
+  {
+   "a": "n3_124_280",
+   "b": "n3_230_280"
+  },
+  {
+   "a": "n3_230_280",
+   "b": "n3_312_280"
+  },
+  {
+   "a": "n3_312_280",
+   "b": "n3_420_280"
+  },
+  {
+   "a": "n3_420_280",
+   "b": "n3_524_280"
+  },
+  {
+   "a": "n3_524_280",
+   "b": "n3_610_280"
+  },
+  {
+   "a": "n3_610_280",
+   "b": "n3_710_280"
+  },
+  {
+   "a": "n3_710_280",
+   "b": "n3_800_280"
+  },
+  {
+   "a": "n3_420_80",
+   "b": "n3_420_280"
+  },
+  {
+   "a": "n3_420_280",
+   "b": "n3_420_480"
+  },
+  {
+   "a": "n1_444_80",
+   "b": "n2_444_80",
+   "type": "lift"
+  },
+  {
+   "a": "n1_710_304",
+   "b": "n2_710_304",
+   "type": "stairs"
+  },
+  {
+   "a": "n2_444_80",
+   "b": "n3_444_80",
+   "type": "lift"
+  },
+  {
+   "a": "n2_710_304",
+   "b": "n3_710_304",
+   "type": "stairs"
+  }
+ ],
+ "rooms": [
+  {
+   "id": "tiep-don",
+   "name": "Tiếp đón & Đăng ký khám",
+   "short": "Tiếp đón",
+   "floor": 1,
+   "category": "reception",
+   "keywords": "dang ky lay so kham benh bhyt",
+   "rect": [
+    4,
+    12,
+    16.8,
+    13.6
+   ],
+   "door": "n1_124_256"
+  },
+  {
+   "id": "cap-cuu",
+   "name": "Khoa Cấp cứu",
+   "short": "Cấp cứu",
+   "floor": 1,
+   "category": "emergency",
+   "keywords": "cap cuu khan cap 115",
+   "rect": [
+    22.4,
+    12,
+    17.6,
+    13.6
+   ],
+   "door": "n1_312_256"
+  },
+  {
+   "id": "nha-thuoc",
+   "name": "Nhà thuốc",
+   "short": "Nhà thuốc",
+   "floor": 1,
+   "category": "pharmacy",
+   "keywords": "mua thuoc don thuoc",
+   "rect": [
+    44.4,
+    14.4,
+    16,
+    11.2
+   ],
+   "door": "n1_524_256"
+  },
+  {
+   "id": "thu-ngan",
+   "name": "Thu ngân – Viện phí",
+   "short": "Thu ngân",
+   "floor": 1,
+   "category": "payment",
+   "keywords": "dong tien vien phi thanh toan",
+   "rect": [
+    62,
+    12,
+    18,
+    13.6
+   ],
+   "door": "n1_710_256"
+  },
+  {
+   "id": "xet-nghiem",
+   "name": "Khoa Xét nghiệm",
+   "short": "Xét nghiệm",
+   "floor": 1,
+   "category": "lab",
+   "keywords": "lay mau mau nuoc tieu",
+   "rect": [
+    4,
+    30.4,
+    16.8,
+    13.6
+   ],
+   "door": "n1_124_304"
+  },
+  {
+   "id": "cdha",
+   "name": "Chẩn đoán hình ảnh (X-quang, CT, siêu âm)",
+   "short": "X-quang · CT",
+   "floor": 1,
+   "category": "imaging",
+   "keywords": "x quang ct mri sieu am chup",
+   "rect": [
+    22.4,
+    30.4,
+    17.6,
+    13.6
+   ],
+   "door": "n1_312_304"
+  },
+  {
+   "id": "wc-1",
+   "name": "Nhà vệ sinh tầng 1",
+   "short": "WC",
+   "floor": 1,
+   "category": "wc",
+   "keywords": "toilet ve sinh",
+   "rect": [
+    44.4,
+    30.4,
+    16,
+    13.6
+   ],
+   "door": "n1_524_304"
+  },
+  {
+   "id": "cong-chinh",
+   "name": "Cổng chính",
+   "short": "Cổng chính",
+   "floor": 1,
+   "category": "entrance",
+   "keywords": "cong vao",
+   "rect": [
+    35,
+    49.6,
+    14,
+    5.6
+   ],
+   "door": "n1_420_496"
+  },
+  {
+   "id": "thang-may-1",
+   "name": "Sảnh thang máy tầng 1",
+   "short": "Thang máy",
+   "floor": 1,
+   "category": "lift",
+   "keywords": "thang may",
+   "rect": [
+    44.4,
+    4,
+    10,
+    8
+   ],
+   "door": "n1_444_80"
+  },
+  {
+   "id": "cau-thang-1",
+   "name": "Cầu thang bộ tầng 1",
+   "short": "Cầu thang",
+   "floor": 1,
+   "category": "stairs",
+   "keywords": "cau thang bo",
+   "rect": [
+    62,
+    30.4,
+    18,
+    13.6
+   ],
+   "door": "n1_710_304"
+  },
+  {
+   "id": "noi",
+   "name": "Khoa Nội tổng hợp",
+   "short": "Khoa Nội",
+   "floor": 2,
+   "category": "clinic",
+   "keywords": "noi kham noi",
+   "rect": [
+    4,
+    12,
+    16.8,
+    13.6
+   ],
+   "door": "n2_124_256"
+  },
+  {
+   "id": "nhi",
+   "name": "Khoa Nhi",
+   "short": "Khoa Nhi",
+   "floor": 2,
+   "category": "clinic",
+   "keywords": "tre em nhi",
+   "rect": [
+    22.4,
+    12,
+    17.6,
+    13.6
+   ],
+   "door": "n2_312_256"
+  },
+  {
+   "id": "rhm",
+   "name": "Khoa Răng Hàm Mặt",
+   "short": "Răng Hàm Mặt",
+   "floor": 2,
+   "category": "clinic",
+   "keywords": "rang ham mat nha khoa",
+   "rect": [
+    44.4,
+    14.4,
+    16,
+    11.2
+   ],
+   "door": "n2_524_256"
+  },
+  {
+   "id": "tmh",
+   "name": "Khoa Tai Mũi Họng",
+   "short": "Tai Mũi Họng",
+   "floor": 2,
+   "category": "clinic",
+   "keywords": "tai mui hong",
+   "rect": [
+    62,
+    12,
+    18,
+    13.6
+   ],
+   "door": "n2_710_256"
+  },
+  {
+   "id": "mat",
+   "name": "Khoa Mắt",
+   "short": "Khoa Mắt",
+   "floor": 2,
+   "category": "clinic",
+   "keywords": "mat nhan khoa",
+   "rect": [
+    4,
+    30.4,
+    16.8,
+    13.6
+   ],
+   "door": "n2_124_304"
+  },
+  {
+   "id": "da-lieu",
+   "name": "Khoa Da liễu",
+   "short": "Da liễu",
+   "floor": 2,
+   "category": "clinic",
+   "keywords": "da lieu",
+   "rect": [
+    22.4,
+    30.4,
+    17.6,
+    13.6
+   ],
+   "door": "n2_312_304"
+  },
+  {
+   "id": "wc-2",
+   "name": "Nhà vệ sinh tầng 2",
+   "short": "WC",
+   "floor": 2,
+   "category": "wc",
+   "keywords": "toilet ve sinh",
+   "rect": [
+    44.4,
+    30.4,
+    16,
+    13.6
+   ],
+   "door": "n2_524_304"
+  },
+  {
+   "id": "thang-may-2",
+   "name": "Sảnh thang máy tầng 2",
+   "short": "Thang máy",
+   "floor": 2,
+   "category": "lift",
+   "keywords": "thang may",
+   "rect": [
+    44.4,
+    4,
+    10,
+    8
+   ],
+   "door": "n2_444_80"
+  },
+  {
+   "id": "cau-thang-2",
+   "name": "Cầu thang bộ tầng 2",
+   "short": "Cầu thang",
+   "floor": 2,
+   "category": "stairs",
+   "keywords": "cau thang bo",
+   "rect": [
+    62,
+    30.4,
+    18,
+    13.6
+   ],
+   "door": "n2_710_304"
+  },
+  {
+   "id": "ngoai",
+   "name": "Khoa Ngoại",
+   "short": "Khoa Ngoại",
+   "floor": 3,
+   "category": "clinic",
+   "keywords": "ngoai khoa",
+   "rect": [
+    4,
+    12,
+    16.8,
+    13.6
+   ],
+   "door": "n3_124_256"
+  },
+  {
+   "id": "phong-mo",
+   "name": "Khu Phòng mổ",
+   "short": "Phòng mổ",
+   "floor": 3,
+   "category": "surgery",
+   "keywords": "mo phau thuat",
+   "rect": [
+    22.4,
+    12,
+    17.6,
+    13.6
+   ],
+   "door": "n3_312_256"
+  },
+  {
+   "id": "san",
+   "name": "Khoa Sản phụ khoa",
+   "short": "Sản phụ khoa",
+   "floor": 3,
+   "category": "clinic",
+   "keywords": "san phu khoa thai",
+   "rect": [
+    44.4,
+    14.4,
+    16,
+    11.2
+   ],
+   "door": "n3_524_256"
+  },
+  {
+   "id": "icu",
+   "name": "Hồi sức tích cực (ICU)",
+   "short": "ICU",
+   "floor": 3,
+   "category": "surgery",
+   "keywords": "hoi suc icu",
+   "rect": [
+    62,
+    12,
+    18,
+    13.6
+   ],
+   "door": "n3_710_256"
+  },
+  {
+   "id": "tim-mach",
+   "name": "Khoa Tim mạch",
+   "short": "Tim mạch",
+   "floor": 3,
+   "category": "clinic",
+   "keywords": "tim mach huyet ap",
+   "rect": [
+    4,
+    30.4,
+    16.8,
+    13.6
+   ],
+   "door": "n3_124_304"
+  },
+  {
+   "id": "cang-tin",
+   "name": "Căng tin",
+   "short": "Căng tin",
+   "floor": 3,
+   "category": "food",
+   "keywords": "an uong ca phe",
+   "rect": [
+    22.4,
+    30.4,
+    17.6,
+    13.6
+   ],
+   "door": "n3_312_304"
+  },
+  {
+   "id": "hanh-chinh",
+   "name": "Phòng Hành chính",
+   "short": "Hành chính",
+   "floor": 3,
+   "category": "admin",
+   "keywords": "hanh chinh giay to",
+   "rect": [
+    44.4,
+    30.4,
+    16,
+    13.6
+   ],
+   "door": "n3_524_304"
+  },
+  {
+   "id": "thang-may-3",
+   "name": "Sảnh thang máy tầng 3",
+   "short": "Thang máy",
+   "floor": 3,
+   "category": "lift",
+   "keywords": "thang may",
+   "rect": [
+    44.4,
+    4,
+    10,
+    8
+   ],
+   "door": "n3_444_80"
+  },
+  {
+   "id": "cau-thang-3",
+   "name": "Cầu thang bộ tầng 3",
+   "short": "Cầu thang",
+   "floor": 3,
+   "category": "stairs",
+   "keywords": "cau thang bo",
+   "rect": [
+    62,
+    30.4,
+    18,
+    13.6
+   ],
+   "door": "n3_710_304"
+  }
+ ]
+}

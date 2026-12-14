@@ -1,0 +1,7 @@
+.dart_tool/
+build/
+.flutter-plugins*
+.packages
+.idea/
+*.iml
+qr_posters/

@@ -1,0 +1,29 @@
+name: benhvien_nav
+description: Ứng dụng định vị trong nhà và chỉ đường tới các khoa phòng bệnh viện.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sensors_plus: ^6.1.1        # gia tốc kế, con quay, từ kế, áp kế
+  wifi_scan: ^0.4.1+1         # quét Wi‑Fi (Android)
+  mobile_scanner: ^6.0.2      # quét mã QR
+  flutter_tts: ^4.2.0         # đọc hướng dẫn bằng giọng nói
+  path_provider: ^2.1.4       # lưu dữ liệu khảo sát Wi‑Fi
+  google_fonts: ^6.2.1        # phông Be Vietnam Pro
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/hospital_map.json
+    - assets/wifi_fingerprints.json
