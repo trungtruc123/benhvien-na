@@ -43,6 +43,11 @@ def patch_ios():
         t = open(pod, encoding='utf-8').read()
         t = re.sub(r"^#?\s*platform :ios, '[\d.]+'", "platform :ios, '15.5'", t, flags=re.M)
         open(pod, 'w', encoding='utf-8').write(t)
+    pbx = os.path.join(ROOT, 'ios', 'Runner.xcodeproj', 'project.pbxproj')
+    if os.path.exists(pbx):
+        t = open(pbx, encoding='utf-8').read()
+        t = re.sub(r'IPHONEOS_DEPLOYMENT_TARGET = [\d.]+;', 'IPHONEOS_DEPLOYMENT_TARGET = 15.5;', t)
+        open(pbx, 'w', encoding='utf-8').write(t)
     print('Đã cập nhật quyền iOS')
 
 patch_android(); patch_ios()
