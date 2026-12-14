@@ -38,7 +38,7 @@ class HeadingEstimator {
     hy /= normH;
     hz /= normH;
     final normA = math.sqrt(ax * ax + ay * ay + az * az);
-    final nax = ax / normA, nay = ay / normA, naz = az / normA;
+    final nax = ax / normA, naz = az / normA;
     final myN = naz * hx - nax * hz;
     final az0 = radToDeg(math.atan2(hy, myN)); // phương vị trục y (đỉnh máy)
     final mag = (az0 + 360) % 360;
