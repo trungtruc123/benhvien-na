@@ -1,5 +1,7 @@
 name: Build APK
 on: [workflow_dispatch, push]
+permissions:
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -12,6 +14,14 @@ jobs:
       - run: ./setup.sh
       - run: flutter analyze --no-fatal-infos --no-fatal-warnings
       - run: flutter test
-      - run: flutter build apk --release
+      - run: flutter build apk --release && cp build/app/outputs/flutter-apk/app-release.apk build/app/outputs/flutter-apk/benhvien-nav.apk
       - uses: actions/upload-artifact@v4
-        with: { name: benhvien-nav-apk, path: build/app/outputs/flutter-apk/app-release.apk }
+        with: { name: benhvien-nav-apk, path: build/app/outputs/flutter-apk/benhvien-nav.apk }
+      - name: Đăng APK lên trang Releases (tải thẳng trên điện thoại)
+        if: github.ref == 'refs/heads/main'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.0.${{ github.run_number }}
+          name: Bản ${{ github.run_number }}
+          body: Cài file benhvien-nav.apk trên điện thoại Android (cho phép "Cài ứng dụng không rõ nguồn gốc").
+          files: build/app/outputs/flutter-apk/benhvien-nav.apk
